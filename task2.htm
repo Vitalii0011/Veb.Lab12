@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Cheat Sheet</title>
+    <link rel="stylesheet" href="task2.css">
+</head>
+
+<body>
+    <div class="class_up">
+        <div class="text-with-columns">
+            <a href="task2.html">Вхід</a>
+            <a href="register.html">Реєстрація</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="cheat-sheet-grid">
+
+            <div class="column">
+                <h2 class="title-blue">Create a Repository</h2>
+                <p>From scratch -- Create a new local repository</p>
+                <div class="code">$ git init [project name]</div>
+
+                <p>Download from an existing repository</p>
+                <div class="code">$ git clone my_url</div>
+
+                <h2 class="title-blue">Observe your Repository</h2>
+                <p>List new or modified files not yet committed</p>
+                <div class="code">$ git status</div>
+
+                <p>Show the changes to files not yet staged</p>
+                <div class="code">$ git diff</div>
+
+                <p>Show the changes to staged files</p>
+                <div class="code">$ git diff --cached</div>
+
+                <p>Show all staged and unstaged file changes</p>
+                <div class="code">$ git diff HEAD</div>
+
+                <p>Show the changes between two commit ids</p>
+                <div class="code">$ git diff commit1 commit2</div>
+
+                <p>List the change dates and authors for a file</p>
+                <div class="code">$ git blame [file]</div>
+            </div>
+
+            <div class="column">
+                <h2 class="title-green">Working with Branches</h2>
+                <p>List all local branches</p>
+                <div class="code">$ git branch</div>
+
+                <p>List all branches, local and remote</p>
+                <div class="code">$ git branch -av</div>
+
+                <p>Switch to a branch, my_branch, and update working directory</p>
+                <div class="code">$ git checkout my_branch</div>
+
+                <p>Create a new branch called new_branch</p>
+                <div class="code">$ git branch new_branch</div>
+
+                <p>Delete the branch called my_branch</p>
+                <div class="code">$ git branch -d my_branch</div>
+
+                <p>Merge branch_a into branch_b</p>
+                <div class="code">$ git checkout branch_b</div>
+                <div class="code">$ git merge branch_a</div>
+
+                <p>Tag the current commit</p>
+                <div class="code">$ git tag my_tag</div>
+            </div>
+
+            <div class="column">
+                <h2 class="title-dark">Make a change</h2>
+                <p>Stages the file, ready for commit</p>
+                <div class="code">$ git add [file]</div>
+
+                <p>Stage all changed files, ready for commit</p>
+                <div class="code">$ git add .</div>
+
+                <p>Commit all staged files to versioned history</p>
+                <div class="code">$ git commit -m "commit message"</div>
+
+                <p>Commit all your tracked files to versioned history</p>
+                <div class="code">$ git commit -am "commit message"</div>
+
+                <p>Unstages file, keeping the file changes</p>
+                <div class="code">$ git reset [file]</div>
+
+                <p>Revert everything to the last commit</p>
+                <div class="code">$ git reset --hard</div>
+            </div>
+
+            <div class="column">
+                <h2 class="title-orange">Synchronize</h2>
+                <p>Get the latest changes from origin (no merge)</p>
+                <div class="code">$ git fetch</div>
+
+                <p>Fetch the latest changes from origin and merge</p>
+                <div class="code">$ git pull</div>
+
+                <p>Fetch the latest changes from origin and rebase</p>
+                <div class="code">$ git pull --rebase</div>
+
+                <p>Push local changes to the origin</p>
+                <div class="code">$ git push</div>
+
+                <h2 class="title-orange">Finally!</h2>
+                <p>When in doubt, use git help</p>
+                <div class="code">$ git command --help</div>
+
+                <p style="margin-top: 20px;">Or visit <a href="#" style="color: #3b89cc;">training.github.com</a> for
+                    official GitHub training.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="class_down">
+        <div class="text_down">
+            Права захищені ©
+        </div>
+    </div>
+</body>
+
+</html>
